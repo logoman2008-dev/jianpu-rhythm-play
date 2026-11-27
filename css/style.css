@@ -769,3 +769,8 @@ details.howto-box[open] > summary::before { transform: rotate(90deg); }
 details.howto-box .howto { margin-top: 10px; padding-top: 0; border-top: 0; }
 /* 版權聲明壓成一行，細節放服務條款 */
 .legal-note.slim { padding: 7px 10px; font-size: 11.5px; line-height: 1.6; }
+
+/* 調音器收音量表：門檻標記沿用 .mic-level，但刻度是 dB（小聲也看得出來） */
+.tuner-input { display: flex; align-items: center; gap: 8px; margin: 6px 0 8px; }
+.tuner-input .mic-level { flex: 1 1 auto; width: auto; min-width: 90px; }
+.tuner-input .mic-verdict { margin-left: 0; white-space: normal; line-height: 1.25; }
